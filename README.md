@@ -94,4 +94,4 @@ Edit `config.h` and recompile:
 
 ## License
 
-MIT
+GPL-3.0
